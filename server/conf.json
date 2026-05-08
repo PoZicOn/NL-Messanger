@@ -1,0 +1,5 @@
+{
+	"hostIP": "0.0.0.0",
+    "port": 9999,
+    "db_path": "mess.db"
+}
